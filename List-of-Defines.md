@@ -5,7 +5,7 @@ Aura can be configured by a set of defines that enable or disable certain blocks
 project.addDefine("AURA_DEBUG");
 
 // Set a define with a value:
-project.addDefine("AURA_ASSERT_LEVEL=Error")
+project.addDefine("AURA_ASSERT_LEVEL=Error");
 ```
 
 ## List of Defines
