@@ -23,7 +23,7 @@ For a list of backend specific defines that are automatically set during compila
   - Targets: all
 
 - <a id="AURA_ASSERT_QUIT" href="#AURA_ASSERT_QUIT">`AURA_ASSERT_QUIT`</a>:
-  Whether to quit the running application in case of assertion failures
+  Whether to quit the running application in case of assertion failures.
   - Values: valueless
   - Targets: all
 
