@@ -16,10 +16,10 @@ Aura.loadAssets(loadConfig, () -> {
 	// Accessing the loaded HRTF
 	final myHRTF: Null<aura.types.HRTF> = Aura.getHRTF(kha.Assets.blobs.MyHRTF_mhrName);
 
-	// Assume that we already loaded a sound called `mySound`
+	// Assume that we already loaded a sound called `mySound` (not shown in this example)
 	final handle = Aura.createHandle(Play, mySound, true);
 	new HRTFPanner(handle, myHRTF);
 
 	handle.play();
-}
+});
 ```
