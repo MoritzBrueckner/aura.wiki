@@ -10,7 +10,13 @@ project.addDefine("AURA_ASSERT_LEVEL=Error");
 
 ## List of Defines
 
-For a list of backend specific defines that are automatically set during compilation (not included in the following list), please refer to https://github.com/MoritzBrueckner/aura/blob/master/Backends/readme.md#defines.
+The following list contains all defines that are meant to be set by the user.
+
+>  There exist more defines that are automatically set during compilation that are listed in other places:
+> - [Backend specific defines](https://github.com/MoritzBrueckner/aura/blob/master/Backends/readme.md#defines)
+> - [Profiling](https://github.com/MoritzBrueckner/aura/wiki/Profiling#optick-integration)
+
+---
 
 - <a id="AURA_ASSERT_LEVEL" href="#AURA_ASSERT_LEVEL">`AURA_ASSERT_LEVEL`</a>:
   The minimum level for assertions to include in the build output, assertions below this level are completely ignored and are not included in the build output.
