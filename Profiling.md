@@ -18,4 +18,4 @@ Aura comes with a small utility class ([source code and API](https://github.com/
    ```js
    process.env["AURA_OPTICK_PATH"] = path.join(__dirname, project.localLibraryPath, 'Optick');
    ```
-   Comment or remove this line to disable Optick in your hxcpp builds.
+   Comment or remove this line to disable Optick in your hxcpp builds. If Optick is enabled, an `AURA_WITH_OPTICK` define is set.
